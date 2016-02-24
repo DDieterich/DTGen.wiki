@@ -10,7 +10,8 @@ Just testing out the Github Wiki...
 
 ### Heading 3
 
-> for i in 1 .. 10
-> loop
->    null;
-> end;
+    -- This is a code block
+    for i in 1 .. 10
+    loop
+       null;
+    end;
