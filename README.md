@@ -1,12 +1,12 @@
 ![DTGen_Project.png](DTGen_Project.png)
 
-(For the top-level Wiki link, go to [WikiHome](Home.md))
+(For the top-level Wiki link, go to [WikiHome](Home))
 
 (For the Master Branch, go to [MasterBranch](http://github.com/DDieterich/dtgen))
 
 ### Oracle Database Source Code Generation Tool for Relational Designers ###
 
-DTGen is a data driven source code generator that creates Oracle data dictionary language (DDL) scripts and Oracle Application Express (APEX) export files.  Some of the functionality available in DTGen are described in the [DTGen Functionality Wiki Page](DTGenFunctionality.md).
+DTGen is a data driven source code generator that creates Oracle data dictionary language (DDL) scripts and Oracle Application Express (APEX) export files.  Some of the functionality available in DTGen are described in the [DTGen Functionality Wiki Page](DTGenFunctionality).
 
 DTGen Pre-Release 0.12 published on 10-October-2012. Download available [here](dtgen_0.12.zip).  Hardware/Software requirements for DTGen are listed at PreRelease12Compatibility.  Release Notes are available at PreRelease12ReleaseNotes
 
@@ -26,7 +26,7 @@ DTGen is a developers tool that reduces the man hours required to deliver basic 
 
 The screen shots displayed below are very eye-catching. However, most of DTGen's functionality is the back-end code generated to support those Graphical User Interfaces. A quick run-through of the "Basics", "AsOf", and "Tiers" Demos included in the download will give some indication of this capability.
 
-A more current description of DTGen functionality can be found at the [DTGen Functionality Wiki Page](DTGenFunctionality.md).
+A more current description of DTGen functionality can be found at the [DTGen Functionality Wiki Page](DTGenFunctionality).
 
 ### Sample Screen Shots ###
 

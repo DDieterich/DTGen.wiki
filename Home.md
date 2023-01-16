@@ -8,23 +8,23 @@ The following wiki pages are organized by phase
 
   * [ProjectGoals](ProjectGoals.pdf)
   * [ProblemStatements](ProblemStatements.pdf)
-  * [DTGenFunctionality](DTGenFunctionality.md)
+  * [DTGenFunctionality](DTGenFunctionality)
 
 ### Project Management ###
 
-  * [ProjectStatus](ProjectStatus.md)]
-  * [ReleaseProcess](ReleaseProcess.md)
+  * [ProjectStatus](ProjectStatus)
+  * [ReleaseProcess](ReleaseProcess)
   * [RedMineWorkFlowDiagram](RedMineWorkFlowDiagram.png)
 
 ### Design ###
 
   * [CapabilitiesMatrix](CapabilitiesMatrix.pdf)
   * [DTGen\_Notes](DTGen_Notes.pdf)
-  * [DB\_User\_Connection\_From\_MT\_Schema](DB_User_Connection_From_MT_Schema.md)
+  * [DB\_User\_Connection\_From\_MT\_Schema](DB_User_Connection_From_MT_Schema)
 
 ### Implementation ###
 
-  * [DTGenModificationProcedure](DTGenModificationProcedure.md)
+  * [DTGenModificationProcedure](DTGenModificationProcedure)
 
 ### Quality Assurance ###
 
@@ -32,5 +32,5 @@ The following wiki pages are organized by phase
 
 ### Deployment ###
 
-  * [Compatibility](Compatibility.md)
-  * [ReleaseNotes](ReleaseNotes.md)
+  * [Compatibility](Compatibility)
+  * [ReleaseNotes](ReleaseNotes)
