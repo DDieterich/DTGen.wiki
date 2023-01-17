@@ -1,4 +1,4 @@
-![DTGen_Project.png](https://github.com/DDieterich/DTGen/raw/wiki/DTGen_Project.png)
+![DTGen_Project.png](DTGen_Project.png)
 
 # Wiki Home Page #
 

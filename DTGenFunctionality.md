@@ -1,7 +1,3 @@
-# Table of Contents #
-
-
-
 # Introduction #
 
 Given a basic entity-relational model and required model meta-data, DTGen generates Oracle SQL, PL/SQL, and APEX source code.  The input for DTGen is data saved to a DTGen schema in an Oracle database.  The data can be entered from a user built SQL\*Loader Control file (an example is included) and/or the DTGen application in APEX.  The output from DTGen is line oriented text data stored in the same DTGen schema.  The text data can be queried from the DTGen schema and/or downloaded as a file via generated URLs in APEX. DTGen runs on [Oracle's Free Database](http://www.oracle.com/technetwork/database/express-edition/overview/index.html).  See [Compatibility](Compatibility) for more details on software versions.
